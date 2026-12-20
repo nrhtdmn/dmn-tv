@@ -1,36 +1,34 @@
 [
-
   {
     "id": 1,
-    "title": "Bluey 1. Sezon ",
+    "title": "Bluey 1. Sezon",
     "description": "Bluey, annesi, babası ve küçük kız kardeşi Bingo ile birlikte yaşayan sevimli ve enerjik bir Mavi Heeler yavru köpeğidir. Sınırsız enerjisini ve hayal gücünü keşfetmek, gülmek ve tüm arkadaşları ve ailesiyle oynamak için kullanıyor",
     "type": "youtube",
     "url": "7eoDtneR3Os",
-    "durationSeconds": 2313 
+    "durationSeconds": 2313
   },
-{
-    "id": 11,
-    "title": "Maşa ve Koca Ayı-Güneş ",
+  {
+    "id": 2,
+    "title": "Maşa ve Koca Ayı-Güneş",
     "description": "Maşa İle Koca Ayı",
     "type": "youtube",
     "url": "QUZocN5bjsQ",
     "durationSeconds": 3931
   },
-    {
-    "id": 1,
-    "title": "Üç Kağıtçı-Kemal Sunal ",
+  {
+    "id": 3,
+    "title": "Üç Kağıtçı-Kemal Sunal",
     "description": "Üç Kağıtçı filminin oyuncuları, Kemal Sunal , Ülkü Özen,  Ali Şen, Turgut Özatay, Nizam Ergüden, Reha Yurdakul, Hakkı Kıvanç, Arap Celal, Zeki Sezer, Muhteşem Durukan, Zehra Uçar, Renan Fosforoğlu, Yadigar Ejder, Zeki Alpan, Haydar Karaer, Ahmet Turgutlu, Ayten Koçak , İsmail Cavcı.",
     "type": "youtube",
     "url": "wmPSBa1SRA4",
-    "durationSeconds": 4887 
+    "durationSeconds": 4887
   },
-    {
-    "id": 2,
-    "title": "Sakar Şakir-Kemal Sunal ",
+  {
+    "id": 4,
+    "title": "Sakar Şakir-Kemal Sunal",
     "description": "Sakar Şakir,  Kemal Sunal, Ali Şen, Adile Naşit'in başrollerini paylaştığı 1977 yapımı bir Türk filmidir",
     "type": "youtube",
     "url": "TgafR1fzii0",
-    "durationSeconds": 4897 
+    "durationSeconds": 4897
   }
 ]
-
